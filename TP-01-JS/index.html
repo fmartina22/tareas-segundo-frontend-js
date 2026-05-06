@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discogs Album</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black min-h-screen flex flex-col items-center pb-10 pt-5">
+    
+    
+    
+    <div class="flex w-full justify-around items-center gap-4 mb-6">
+
+
+        <button id="homeBtn" class="bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-red-400">
+            🏡 Inicio
+        </button>
+
+        <h1 class="text-3xl font-bold text-cyan-800">Calificador de albumes 🎶</h1>
+
+
+        <button id="favsBtn" class="bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-red-400">
+            🌟 Mis Favoritos
+        </button>
+    </div>
+
+    <div class="flex flex-col sm:flex-row  items-center gap-4 mb-6">
+        <input id="busquedaInput" type="text" placeholder="Buscar artista o álbum..."
+    class="border border-gray-300 rounded-md px-4 py-2 bg-white shadow-sm w-72">
+    <button id="buscarBtn" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Buscar</button>
+    </div>
+
+    <div id="albumsContainer"
+    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-4 w-full max-w-6xl">
+
+</div>
+    
+<script src="index.js"></script>
+    
+</body>
+</html>
